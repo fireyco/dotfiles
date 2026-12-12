@@ -38,3 +38,5 @@
 .config/chromium
 .mozilla
 .pki
+.config/git/config
+*.omarchy-sha
