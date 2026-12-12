@@ -1,0 +1,41 @@
+# Generated from policy/chezmoi.paths. Do not edit here.
+#
+# Omarchy owns some of these and this repo generates others. A file
+# with two owners is a file that fights itself: omarchy apply writes
+# it, chezmoi apply puts it back, and chezmoi diff is never clean.
+.bashrc
+.bash_profile
+.config/hypr
+.config/waybar
+.config/ghostty
+.config/alacritty
+.config/walker
+.config/omarchy
+.config/systemd
+.local/share/omarchy
+.local/state
+.cache
+.config/shell
+.config/zed/settings.json
+.config/zed/keymap.json
+.config/nvim/lazyvim.json
+.config/nvim/lua/plugins/theme.lua
+.config/nvim/lua/plugins/local.lua
+.config/nvim/lua/config/options-local.lua
+.ssh/config
+.config/1Password/ssh/agent.toml
+.config/git/config
+.config/git/profiles/.review-token
+.config/git/profiles/.builder-token
+.config/git/profiles/.*token*
+.config/git/profiles/*.token
+.ssh
+.gnupg
+.claude
+.codex
+.config/1Password
+.config/BraveSoftware
+.config/google-chrome
+.config/chromium
+.mozilla
+.pki

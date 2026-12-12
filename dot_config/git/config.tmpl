@@ -1,0 +1,23 @@
+# Rendered by chezmoi. Values in {{ }} are read at apply time, never stored,
+# so this is safe even though the dotfiles repo is private.
+#
+# Verify before applying:
+#   chezmoi execute-template < $(chezmoi source-path)/dot_config/git/config.tmpl
+[user]
+    name = Guru
+    email = {{ onepasswordRead "op://Personal/git/email" }}
+    signingkey = {{ onepasswordRead "op://Personal/git/signingkey" }}
+[gpg]
+    format = ssh
+[commit]
+    gpgsign = true
+[core]
+    pager = delta
+[init]
+    defaultBranch = main
+[pull]
+    rebase = true
+[push]
+    autoSetupRemote = true
+[diff]
+    colorMoved = default
