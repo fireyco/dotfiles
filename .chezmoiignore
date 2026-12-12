@@ -24,7 +24,6 @@
 .config/nvim/lua/config/options-local.lua
 .ssh/config
 .config/1Password/ssh/agent.toml
-.config/git/config
 .config/git/profiles/.review-token
 .config/git/profiles/.builder-token
 .config/git/profiles/.*token*
