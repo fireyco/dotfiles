@@ -1,4 +1,5 @@
-# Generated from policy/chezmoi.paths. Do not edit here.
+# Generated from policy/chezmoi.paths. Do not edit here — this file is
+# rewritten on every apply, and a line added by hand will disappear.
 #
 # Omarchy owns some of these and this repo generates others. A file
 # with two owners is a file that fights itself: omarchy apply writes
@@ -40,3 +41,4 @@
 .mozilla
 .pki
 *.omarchy-sha
+*.orig
